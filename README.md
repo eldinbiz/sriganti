@@ -6,6 +6,15 @@
 
 > *Light as a sunbird. Portable Flutter & Dart for Windows.*
 
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+>
+> Sriganti has been superseded by [**YAWPS (`eldinbiz/yawps`)**](https://github.com/eldinbiz/yawps) — a more comprehensive, multi-engine portable workstation manager for Windows 10 and 11 (Zero-UAC).
+>
+> YAWPS provides first-class **Flutter** and **Dart** SDK management alongside **PHP**, **Go**, and **Node.js** engines, plus **Composer** and **Node Package Managers** (`npm`, `pnpm`, `Yarn`, `Corepack`) in a single Go/Wails executable with both Desktop GUI and CLI support.
+
+---
+
 A standalone, Zero-UAC desktop manager for installing, linking, and maintaining portable Flutter and Dart SDKs on Windows 10 and 11.
 
 ---
